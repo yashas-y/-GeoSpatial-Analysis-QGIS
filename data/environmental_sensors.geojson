@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "name": "environmental_sensors",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:EPSG::4326" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S01", "type": "air_quality", "aqi": 78, "pm25": 22.4, "temperature_c": 24.1, "humidity_pct": 62, "status": "active" },
+      "geometry": { "type": "Point", "coordinates": [-73.990, 40.744] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S02", "type": "air_quality", "aqi": 105, "pm25": 38.7, "temperature_c": 25.3, "humidity_pct": 55, "status": "active" },
+      "geometry": { "type": "Point", "coordinates": [-73.985, 40.738] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S03", "type": "noise", "aqi": null, "pm25": null, "temperature_c": 23.8, "humidity_pct": 65, "status": "active", "noise_db": 72 },
+      "geometry": { "type": "Point", "coordinates": [-73.975, 40.755] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S04", "type": "water_quality", "aqi": null, "pm25": null, "temperature_c": 18.2, "humidity_pct": 88, "status": "active", "ph": 7.1, "dissolved_oxygen": 8.5 },
+      "geometry": { "type": "Point", "coordinates": [-73.965, 40.762] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S05", "type": "air_quality", "aqi": 52, "pm25": 14.1, "temperature_c": 22.0, "humidity_pct": 70, "status": "active" },
+      "geometry": { "type": "Point", "coordinates": [-73.960, 40.772] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S06", "type": "air_quality", "aqi": 142, "pm25": 55.3, "temperature_c": 26.7, "humidity_pct": 48, "status": "warning" },
+      "geometry": { "type": "Point", "coordinates": [-73.988, 40.737] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S07", "type": "noise", "aqi": null, "pm25": null, "temperature_c": 24.5, "humidity_pct": 58, "status": "active", "noise_db": 85 },
+      "geometry": { "type": "Point", "coordinates": [-73.982, 40.748] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "sensor_id": "S08", "type": "air_quality", "aqi": 45, "pm25": 11.2, "temperature_c": 21.5, "humidity_pct": 74, "status": "active" },
+      "geometry": { "type": "Point", "coordinates": [-73.958, 40.778] }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "name": "transport_network",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:EPSG::4326" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "road_id": "R1", "name": "Main Avenue", "road_type": "primary", "lanes": 4, "speed_limit_kmh": 50, "traffic_volume": 28000 },
+      "geometry": { "type": "LineString", "coordinates": [[-74.000, 40.740], [-73.980, 40.745], [-73.960, 40.755], [-73.950, 40.770]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "road_id": "R2", "name": "River Road", "road_type": "secondary", "lanes": 2, "speed_limit_kmh": 40, "traffic_volume": 12000 },
+      "geometry": { "type": "LineString", "coordinates": [[-73.998, 40.750], [-73.985, 40.758], [-73.970, 40.768], [-73.958, 40.778]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "road_id": "R3", "name": "Cross Street", "road_type": "primary", "lanes": 3, "speed_limit_kmh": 45, "traffic_volume": 20000 },
+      "geometry": { "type": "LineString", "coordinates": [[-73.998, 40.752], [-73.975, 40.752], [-73.960, 40.752], [-73.950, 40.752]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "road_id": "R4", "name": "Park Boulevard", "road_type": "tertiary", "lanes": 2, "speed_limit_kmh": 30, "traffic_volume": 5000 },
+      "geometry": { "type": "LineString", "coordinates": [[-73.970, 40.760], [-73.968, 40.768], [-73.965, 40.775], [-73.960, 40.780]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "road_id": "R5", "name": "Industrial Loop", "road_type": "secondary", "lanes": 2, "speed_limit_kmh": 40, "traffic_volume": 8500 },
+      "geometry": { "type": "LineString", "coordinates": [[-73.998, 40.738], [-73.988, 40.736], [-73.978, 40.738], [-73.975, 40.742]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "road_id": "R6", "name": "East Connector", "road_type": "primary", "lanes": 4, "speed_limit_kmh": 50, "traffic_volume": 25000 },
+      "geometry": { "type": "LineString", "coordinates": [[-73.960, 40.742], [-73.958, 40.752], [-73.955, 40.762], [-73.952, 40.775]] }
+    }
+  ]
+}

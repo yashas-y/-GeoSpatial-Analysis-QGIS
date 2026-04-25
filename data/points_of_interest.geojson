@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "name": "points_of_interest",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:EPSG::4326" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": 1, "name": "Central Hospital", "category": "healthcare", "capacity": 500, "risk_score": 3.2 },
+      "geometry": { "type": "Point", "coordinates": [-73.9857, 40.7484] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2, "name": "City Fire Station #1", "category": "emergency", "capacity": 30, "risk_score": 1.5 },
+      "geometry": { "type": "Point", "coordinates": [-73.9712, 40.7527] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 3, "name": "Main Library", "category": "education", "capacity": 200, "risk_score": 2.1 },
+      "geometry": { "type": "Point", "coordinates": [-73.9822, 40.7537] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 4, "name": "Riverside School", "category": "education", "capacity": 800, "risk_score": 4.0 },
+      "geometry": { "type": "Point", "coordinates": [-73.9684, 40.7614] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 5, "name": "Police Precinct 14", "category": "emergency", "capacity": 60, "risk_score": 1.8 },
+      "geometry": { "type": "Point", "coordinates": [-73.9960, 40.7450] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 6, "name": "Community Center", "category": "public", "capacity": 350, "risk_score": 2.7 },
+      "geometry": { "type": "Point", "coordinates": [-73.9750, 40.7580] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 7, "name": "Water Treatment Plant", "category": "infrastructure", "capacity": 0, "risk_score": 4.8 },
+      "geometry": { "type": "Point", "coordinates": [-73.9630, 40.7450] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 8, "name": "Power Substation East", "category": "infrastructure", "capacity": 0, "risk_score": 4.5 },
+      "geometry": { "type": "Point", "coordinates": [-73.9550, 40.7500] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 9, "name": "Park Shelter A", "category": "public", "capacity": 100, "risk_score": 3.0 },
+      "geometry": { "type": "Point", "coordinates": [-73.9700, 40.7680] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 10, "name": "Emergency Clinic", "category": "healthcare", "capacity": 120, "risk_score": 2.5 },
+      "geometry": { "type": "Point", "coordinates": [-73.9900, 40.7560] }
+    }
+  ]
+}
