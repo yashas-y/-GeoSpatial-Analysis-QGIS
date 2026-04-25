@@ -68,7 +68,7 @@ All data is in **EPSG:4326 (WGS 84)** and stored as GeoJSON.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YashChavanWeb/GeoSpatial-Analysis-QGIS.git
+   git clone https://github.com/yashas-y/-GeoSpatial-Analysis-QGIS.git
    ```
 
 2. **Open QGIS** and launch the Python Console (`Plugins > Python Console`)
